@@ -11,6 +11,8 @@
 - [InnoDB Performance Optimization Basics](https://www.percona.com/blog/2013/09/20/innodb-performance-optimization-basics-updated/)
 - [MySQL 101: Tuning MySQL After Upgrading Memory](https://www.percona.com/blog/2020/09/30/mysql-101-tuning-mysql-after-upgrading-memory/)
 - [How MySQL Opens and Closes Tables](https://dev.mysql.com/doc/refman/5.7/en/table-cache.html)
+- [PostgreSQL 16 vs MariaDB 11.4 vs MySQL 8.4 HammerDB TPROC-C Benchmark on NVMe](https://nocthost.com/docs/postgresql-vs-mariadb-vs-mysql-hammerdb)
+- [MariaDB 11.4 & MySQL 8.4 Drop-In Config Generator](https://nocthost.com/tools/database-config-generator)
 
 ## Books
 - [High Performance MySQL](https://www.amazon.co.uk/dp/1449314287)
